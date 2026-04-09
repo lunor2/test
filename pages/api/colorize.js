@@ -14,7 +14,7 @@ export default async function handler(req, res) {
     if (!image) return res.status(400).json({ error: 'Kein Bild übergeben' });
 
     // Start prediction
-    const startResp = await fetch('https://api.replicate.com/v1/models/piddnad/ddcolor/predictions', {
+    const startResp = await fetch('https://api.replicate.com/v1/models/piddnad/ddcolor/versions/ca494ba129e44e45f661d6ece83c4c98a9a7c774cab97fd34a3da865fbd64c42/predictions', {
       method: 'POST',
       headers: {
         'Authorization': `Bearer ${apiKey}`,
